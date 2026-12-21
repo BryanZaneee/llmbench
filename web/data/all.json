@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-20T12:27:37+00:00",
+  "generated_at": "2026-12-21T15:35:32+00:00",
   "sources": [
     {
       "source": "huggingface",
       "source_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
-      "fetched_at": "2026-12-20T12:27:31.838101Z",
+      "fetched_at": "2026-12-21T15:35:28.363812Z",
       "count": 500,
       "published_at": null
     },
     {
       "source": "lmarena",
       "source_url": "https://arena.ai/leaderboard/text",
-      "fetched_at": "2026-12-20T12:27:33.760613Z",
+      "fetched_at": "2026-12-21T15:35:29.805592Z",
       "count": 430,
       "published_at": "2026-12-18"
     },
     {
       "source": "aider",
       "source_url": "https://aider.chat/docs/leaderboards/",
-      "fetched_at": "2026-12-20T12:27:35.479136Z",
+      "fetched_at": "2026-12-21T15:35:31.128471Z",
       "count": 69,
       "published_at": null
     },
